@@ -1,0 +1,7 @@
+#!/usr/bin/env python3
+"""Ken CLI entry point."""
+
+import sys
+from ken.__main__ import main
+
+sys.exit(main())
