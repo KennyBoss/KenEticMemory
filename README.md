@@ -6,6 +6,16 @@
 
 ---
 
+## License / Лицензия
+
+**Business Source License 1.1** — Free for testing, paid for production.
+
+- ✅ Бесплатно: тестирование, обучение, до 100 запросов/день
+- 💰 Платно: продакшен, бизнес, SaaS, коммерческие продукты
+- 📅 Через 4 года → Apache 2.0 (бесплатно для всех)
+
+---
+
 ## English
 
 Write data → another process reads it **immediately**. Zero bytes on disk until saved.
@@ -103,7 +113,11 @@ python -m keneticmemory.tests.bench_memory                   # RAM vs Disk
 
 ### License
 
-Apache License 2.0 — Copyright 2025 Kanan Musaev Yagub oqli
+Business Source License 1.1 — Copyright 2025 Kanan Musaev Yagub oqli
+
+- **Free**: testing, learning, up to 100 requests/day
+- **Paid**: production, business, SaaS, commercial products
+- **After 4 years**: becomes Apache 2.0 (free for all)
 
 ---
 
@@ -204,4 +218,8 @@ python -m keneticmemory.tests.bench_memory                   # RAM vs Диск
 
 ### Лицензия
 
-Apache License 2.0 — Copyright 2025 Kanan Musaev Yagub oqli
+Business Source License 1.1 — Copyright 2025 Kanan Musaev Yagub oqli
+
+- **Бесплатно**: тестирование, обучение, до 100 запросов/день
+- **Платно**: продакшен, бизнес, SaaS, коммерческие продукты
+- **Через 4 года**: станет Apache 2.0 (бесплатно для всех)

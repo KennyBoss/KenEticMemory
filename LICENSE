@@ -1,15 +1,60 @@
-# Apache License 2.0
+# Business Source License 1.1
 
 Copyright 2025 Kanan Musaev Yagub oqli
 
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
+## Terms
 
-    http://www.apache.org/licenses/LICENSE-2.0
+The Licensor hereby grants you the right to copy, modify, create derivative
+works, redistribute, and make non-production use of the Licensed Work.
 
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
+You may make production use of the Licensed Work only if you have obtained
+a commercial license from the Licensor.
+
+## Change Date
+
+Four (4) years from the date the Licensed Work is first published.
+
+On the Change Date, the Licensed Work shall become available under the
+Apache License, Version 2.0.
+
+## Change License
+
+Apache License, Version 2.0
+
+## Production Use
+
+"Production use" means using the Licensed Work in any environment that
+provides services to end users or generates revenue, including but not
+limited to:
+- Internal business operations
+- SaaS or hosted services
+- Embedded in commercial products
+- Any environment serving more than 100 requests per day
+
+## Non-Production Use
+
+You may use the Licensed Work without a commercial license for:
+- Personal learning and experimentation
+- Academic research
+- Testing and evaluation (up to 100 requests per day)
+- Development and debugging
+
+## Obtaining a Commercial License
+
+Contact: Kanan Musaev Yagub oqli
+Email: [your-email@example.com]
+Website: [your-website.com]
+
+Commercial licenses are available on request. Pricing depends on:
+- Number of users/servers
+- Revenue generated
+- Integration scope
+
+## No Warranty
+
+THE LICENSED WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+## Liability
+
+IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY DAMAGES ARISING FROM
+THE USE OF THE LICENSED WORK.
